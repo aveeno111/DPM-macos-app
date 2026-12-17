@@ -1,0 +1,8 @@
+# Never commit DPM itself, its installer, or anything built from it
+*.app
+*.exe
+*.asar
+*.7z
+*.icns
+backups.noindex/
+.DS_Store
