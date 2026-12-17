@@ -4,7 +4,7 @@ Runs the [DPM](https://dpm.lol) desktop app, which is only released for Windows,
 
 DPM is an Electron app, so most of it already works on a Mac. These scripts take DPM's official Windows installer, put its code inside the official macOS version of Electron, and replace the Windows-only parts.
 
-> Unofficial. Not affiliated with or endorsed by DPM or Riot Games. This repository contains only the conversion scripts, not DPM itself: the installer is downloaded from DPM when you build.
+> Unofficial. Not affiliated with or endorsed by DPM or Riot Games. The code here is only the conversion scripts. The ready-made download contains DPM's own app, which belongs to DPM, so it is for private use: remove it from Releases before making this repository public.
 
 ## What works
 
@@ -17,7 +17,18 @@ Not supported: DPM features that read the game's screen. Overlay hotkeys and cli
 
 Tested with DPM 1.9.26 on an Apple silicon Mac running macOS 27.2. Intel Macs are untested.
 
-## Install
+## Download
+
+**[Download DPM for Mac](https://github.com/aveeno111/DPM-macos-app/releases/latest)** (Apple silicon, macOS 12 or later; tested only on macOS 27.2)
+
+1. Download `DPM-<version>-mac-arm64.zip` and unzip it.
+2. Move `DPM.app` to your Applications folder and open it.
+3. macOS blocks it the first time, because the app is not notarized by Apple. Go to System Settings > Privacy & Security, scroll down and click **Open Anyway**.
+4. For overlay hotkeys, turn DPM on in System Settings > Privacy & Security > Input Monitoring.
+
+The download does not update itself. It tells you when a new DPM version is out; to update, download a newer release here or use the updater below.
+
+## Build it yourself
 
 You need Apple's command line tools and [Homebrew](https://brew.sh):
 
