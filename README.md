@@ -15,7 +15,7 @@ DPM is an Electron app, so most of it already works on a Mac. These scripts take
 
 Not supported: DPM features that read the game's screen. Overlay hotkeys and clicks are implemented but have had little testing.
 
-Tested with DPM 1.9.26 on an Apple silicon Mac running macOS 27.2. Intel Macs are untested.
+The current download is DPM 1.10.0. It builds, launches and shows its window correctly on an Apple silicon Mac running macOS 27.2. Sign-in, the League connection and the in-game overlay were tested with 1.9.26, not yet with 1.10.0. Intel Macs are untested.
 
 ## Download
 
